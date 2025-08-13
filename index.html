@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="music-player">
+    <h2>🎵 My Music Playlist</h2>
+
+    <div class="playlist" id="playlist">
+        <!-- Playlist dynamically generated -->
+    </div>
+
+    <div class="controls">
+        <button id="prevBtn">⏮</button>
+        <button id="playPauseBtn">▶️</button>
+        <button id="nextBtn">⏭</button>
+    </div>
+
+    <div class="progress-container">
+        <span id="currentTime">0:00</span>
+        <input type="range" id="progressBar" value="0" min="0" max="100">
+        <span id="duration">0:00</span>
+    </div>
+
+    <div class="volume-control">
+        🔊 <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="1">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
